@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Bloqueador</string>
+    <string name="service_desc">Detecta qual app está aberto para bloquear apps nos horários que você definiu. Nenhum dado sai do aparelho.</string>
+</resources>
